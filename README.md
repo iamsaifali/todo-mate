@@ -10,6 +10,8 @@ A AI-powered todo list application that follows the Bubbletea documentation patt
 - **Confirmation System** - Safe bulk deletion with confirmation
 - **General Conversation** - Handles greetings, thank you, and casual chat
 - **Bubbletea Integration** - Professional chat interface with zero frontend code
+- **Intelligent Text Cleaning** - Automatically removes action words and articles
+- **Duplicate Prevention** - Prevents adding the same task multiple times
 
 ## 🛠️ **Technology Stack**
 
@@ -23,6 +25,41 @@ A AI-powered todo list application that follows the Bubbletea documentation patt
 - Python 3.8+ installed
 - OpenAI API key ([Get one here](https://platform.openai.com/api-keys))
 - ngrok account ([Sign up here](https://ngrok.com/signup))
+
+## 💬 **Conversation Examples**
+
+Your AI Todo Agent understands natural language and handles conversations exactly like this:
+
+**Example Conversation Flow:**
+```
+Agent: Hello! I can help you keep track of your todo list. It's currently empty. Would you like to add anything?
+
+User: I need to buy milk
+Agent: Task 'buy milk' added.
+
+User: also eggs
+Agent: Task 'buy eggs' added.
+
+User: Show me my list
+Agent: Your tasks:
+- buy milk
+- buy eggs
+
+User: Remove eggs
+Agent: Task 'buy eggs' deleted.
+
+User: Show me my list
+Agent: Your tasks:
+- buy milk
+```
+
+**Key Features:**
+- **Smart Text Cleaning**: "I need to buy milk" → stores "buy milk" (preserves action)
+- **Context Awareness**: "also eggs" → understands you want to add eggs
+- **Natural Commands**: "Show me my list", "Remove eggs", "Clear all"
+- **Duplicate Prevention**: Won't add the same task twice
+- **Bulk Operations**: "Remove all" with confirmation
+- **Action Preservation**: Keeps purpose like "buy", "call", "schedule", "visit"
 
 ## 🚀 **Complete Setup & Execution Guide**
 
